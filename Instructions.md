@@ -1,4 +1,4 @@
-#summary Instructions
+#Instructions
 
 #Installation
 Make sure you have [NumPy](http://numpy.org/) and [SciPy](http://scipy.org/) (and of course, a Python environment) installed.
@@ -11,7 +11,7 @@ The code is easiest to install from PyPI. If you have  [pip](http://pypi.python.
 
 If you can't use `pip`, install manually: 
 
-1. [Download](http://code.google.com/p/pymiecoated/downloads/list) the latest package and unzip OR clone the latest version from the repository.
+1. [Download](https://github.com/jleinonen/pymiecoated/releases) the latest release and unzip OR clone the latest version from the repository.
 1. Go to the root directory of the package and run (with sudo if you need the permissions): 
 
     $ python setup.py install 
