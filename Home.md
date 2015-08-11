@@ -10,8 +10,9 @@ The code is easiest to install from PyPI. If you have  [pip](http://pypi.python.
 (using sudo if installing globally).
 
 If you can't use `pip`, install manually: 
-  # [Download](http://code.google.com/p/pymiecoated/downloads/list) the latest package and unzip OR [clone](http://code.google.com/p/pymiecoated/source/checkout) the latest version from the repository.
-  # Go to the root directory of the package and run (with sudo if you need the permissions): 
+
+1. [Download](http://code.google.com/p/pymiecoated/downloads/list) the latest package and unzip OR clone the latest version from the repository.
+1. Go to the root directory of the package and run (with sudo if you need the permissions): 
 
     $ python setup.py install 
 
@@ -62,25 +63,31 @@ should be equal to this:
 
 
 The following attributes are recognized:
-|| _x_ || The size parameter of the sphere, or 2*pi*r/lambda for sphere radius r and wavelength lambda. If _y_ is defined, this is the size parameter of the inner layer (core).||
-|| _eps_ || The complex relative permittivity (dielectric constant). If _eps2_ is defined, this is the relative permittivity of the inner layer.||
-|| _m_ || The complex refractive index. If m2 is defined, this is the refractive index of the core.||
-|| _mu_ || The complex relative permeability.||
-|| _y_ || The size parameter of the outer layer (shell).||
-|| _eps2_ || The complex relative permittivity of the outer layer.||
-|| _m2_ || The complex refractive index of the outer layer.||
+
+| Attribute | Description |
+| --- | --- | 
+| _x_ | The size parameter of the sphere, or 2*pi*r/lambda for sphere radius r and wavelength lambda. If _y_ is defined, this is the size parameter of the inner layer (core). |
+| _eps_ | The complex relative permittivity (dielectric constant). If _eps2_ is defined, this is the relative permittivity of the inner layer. |
+| _m_ | The complex refractive index. If m2 is defined, this is the refractive index of the core. |
+| _mu_ | The complex relative permeability. |
+| _y_ | The size parameter of the outer layer (shell). |
+| _eps2_ | The complex relative permittivity of the outer layer. |
+| _m2_ | The complex refractive index of the outer layer. |
 
 The attributes _m_ and _m2_ are special in the sense that they are shortcuts to the attributes _eps_ and _eps2_. Setting _m_ will also set _mu_ to zero. Currently, multilayered magnetic spheres are not supported, so setting _mu_ together with _m2_, _eps2_ or _y_ will raise an error.
 
 ##Methods
 These methods return the scattering parameters:
-||_qext()_||Extinction efficiency (get the cross section by multiplying the efficiency with pi*r^2 where r is the radius of the sphere)||
-||_qsca()_||Scattering efficiency||
-||_qabs()_||Absorption efficiency||
-||_qb()_||Backscattering efficiency||
-||_asy()_||Asymmetry parameter||
-||_qratio()_||The backscattering ratio, i.e. _qb()_/_qsca()_.||
-||_S12(u)_||The amplitude scattering matrix according to the definition of Bohren and Huffman (1983). The parameter _u_ (-1<=_u_<=1) is the cosine of the scattering angle.||
+
+| Method | Description |
+| --- | --- |
+|_qext()_ | Extinction efficiency (get the cross section by multiplying the efficiency with pi*r^2 where r is the radius of the sphere) |
+| _qsca()_ | Scattering efficiency |
+| _qabs()_ | Absorption efficiency |
+| _qb()_ | Backscattering efficiency |
+| _asy()_ | Asymmetry parameter |
+| _qratio()_ | The backscattering ratio, i.e. _qb()_/_qsca()_. |
+| _S12(u)_ | The amplitude scattering matrix according to the definition of Bohren and Huffman (1983). The parameter _u_ (-1<=_u_<=1) is the cosine of the scattering angle. |
 
 ##Example (magnetic sphere)
 A magnetic sphere with a size parameter 1.5, relative permittivity 5.5+0.8i, and relative permeability 1.1+2.0i.
@@ -125,7 +132,7 @@ This demo requires [matplotlib](http://matplotlib.org/) to run.
 #Citing the code
 No paper publication to cite is currently available. If you'd like to cite this code in a publication, the following reference is suggested:
 
-Leinonen, J., _Python code for calculating Mie scattering from single- and dual-layered spheres_. Available at http://code.google.com/p/pymiecoated/.
+Leinonen, J., _Python code for calculating Mie scattering from single- and dual-layered spheres_. Available at https://github.com/jleinonen/pymiecoated/.
 
 #Original code
 The original MATLAB code by C. Mätzler is available at: http://diogenes.iwt.uni-bremen.de/vt/laser/codes/Mie-Matlab-Maetzler.zip
