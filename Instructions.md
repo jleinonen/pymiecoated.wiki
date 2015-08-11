@@ -1,5 +1,3 @@
-#Instructions
-
 #Installation
 Make sure you have [NumPy](http://numpy.org/) and [SciPy](http://scipy.org/) (and of course, a Python environment) installed.
 
